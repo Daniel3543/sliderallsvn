@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/sliderallsvn/static/css/main.967e88d9.css",
+    "main.js": "/sliderallsvn/static/js/main.ef88b333.js",
+    "static/media/3.jpg": "/sliderallsvn/static/media/3.f6bf4046b6e861d9c4e2.jpg",
+    "static/media/2.jpg": "/sliderallsvn/static/media/2.6ad0315ecc659fe9f5c9.jpg",
+    "static/media/4.jpg": "/sliderallsvn/static/media/4.a5116bd2d08ecaf9dd28.jpg",
+    "static/media/8.jpg": "/sliderallsvn/static/media/8.57db3ec2ee1b4032d4e5.jpg",
+    "static/media/5.jpg": "/sliderallsvn/static/media/5.c7c4066757fe7383fd13.jpg",
+    "static/media/1.jpg": "/sliderallsvn/static/media/1.1df22fbf85702583771e.jpg",
+    "static/media/6.jpg": "/sliderallsvn/static/media/6.9d966ce1fc3bcd0efeed.jpg",
+    "static/media/7.jpg": "/sliderallsvn/static/media/7.ad294f9a29a3aec87dec.jpg",
+    "index.html": "/sliderallsvn/index.html",
+    "main.967e88d9.css.map": "/sliderallsvn/static/css/main.967e88d9.css.map",
+    "main.ef88b333.js.map": "/sliderallsvn/static/js/main.ef88b333.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.967e88d9.css",
+    "static/js/main.ef88b333.js"
+  ]
+}
