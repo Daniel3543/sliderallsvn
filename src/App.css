@@ -1,0 +1,57 @@
+body {
+    overflow: hidden !important;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: black;
+    position: relative;
+}
+
+.lines {
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 45%;
+    right: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 987 !important;
+    display: flex;
+    justify-content: space-between;
+    rotate: 90deg;
+    padding: 0px 20px;
+}
+
+.fake {
+    width: 100%;
+    transition: all .5s;
+    position: relative;
+    left: 0%;
+}
+
+.block {
+    width: 100%;
+    height: 100%;
+    background-size: 100% 100% !important;
+}
+
+button {
+    background: transparent;
+    cursor: pointer;
+    
+    svg {
+        color: black;
+        font-size: 105px;
+        filter: drop-shadow(0 0 3px tan) drop-shadow(0 0 3px tan);
+    }
+}
+
+
+
+
+
